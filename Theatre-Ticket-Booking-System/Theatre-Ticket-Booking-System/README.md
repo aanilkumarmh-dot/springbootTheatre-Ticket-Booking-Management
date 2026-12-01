@@ -1,5 +1,5 @@
 ##---Output---##
-
+https://github.com/aanilkumarmh-dot/Theatre-Ticket-Booking-System/blob/master/dashboard%2Cpng.png?utm_source=chatgpt.com
 1.Dashboard Image : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/dashboard%2Cpng.png
 
 2.Add Record : https://github.com/deepakyaragatti24-max/Theatre-Ticket-Booking-System/blob/master/addRecord.png
