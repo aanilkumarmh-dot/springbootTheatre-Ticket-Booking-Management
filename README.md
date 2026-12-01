@@ -16,3 +16,7 @@ https://github.com/aanilkumarmh-dot/springbootTheatre-Ticket-Booking-Management/
 
 
 https://github.com/aanilkumarmh-dot/springbootTheatre-Ticket-Booking-Management/blob/main/getAllRecords.png?raw=true
+
+
+
+https://github.com/aanilkumarmh-dot/springbootTheatre-Ticket-Booking-Management/blob/main/getByDateAPI.png?raw=true
