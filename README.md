@@ -36,4 +36,4 @@
 
 
 
-anilkumar-theater-booking-management-project-production.up.railway.app
+https://anilkumar-theater-booking-management-project-production.up.railway.app/
