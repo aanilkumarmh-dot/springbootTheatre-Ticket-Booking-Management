@@ -31,3 +31,9 @@
 <img width="625" height="251" alt="deleteRecord" src="https://github.com/user-attachments/assets/52763cae-f907-444c-8103-15acd8fdc651" />
 
 <img width="1097" height="900" alt="deleteByIDAPI" src="https://github.com/user-attachments/assets/be4f6fc1-7b0b-4af7-87a7-db594a8af2e9" />
+
+
+
+
+
+anilkumar-theater-booking-management-project-production.up.railway.app
